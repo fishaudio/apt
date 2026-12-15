@@ -1,0 +1,26 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Tue, 15 Dec 2026 02:58:26 +0000
+Origin: Fish Audio
+Suite: stable
+MD5Sum:
+ 6f684e9d3953004b29d1f8b44f05bb91              537 main/binary-amd64/Packages
+ 505f6e5f5d50aabd3f85da2c85afa600              395 main/binary-amd64/Packages.gz
+ 8b6aa673e19990de90665eb75e4c3659              537 main/binary-arm64/Packages
+ 581ffa4c33690a3699d81db419f94bd3              396 main/binary-arm64/Packages.gz
+SHA1:
+ 9df98445e39201197f854c716908848ff540b1cc              537 main/binary-amd64/Packages
+ 2e64fe4f27bc4849d35d35667b52610be6de1385              395 main/binary-amd64/Packages.gz
+ 3be26a50e99b6fcc4eb6cc87dbd65faafc8ab53b              537 main/binary-arm64/Packages
+ c85aff965cad8ba7a3f4b53012db7e9a0e700e68              396 main/binary-arm64/Packages.gz
+SHA256:
+ 9467a11e58ae0f6a99be59347b2d6454fc21a68a378935c702713945eab9ea73              537 main/binary-amd64/Packages
+ 668957e5793ba453c8258f10887e6aba8993965e8a187a6a0a0d5a859e8fa65a              395 main/binary-amd64/Packages.gz
+ 1cbcfe70c8f521d75276f43b4ea761dcef38de0e967b2974dfb9dd875f5ffbfb              537 main/binary-arm64/Packages
+ 628f90eb5de228fbec8135bed132fc992d9069527461f02d7e9849d6fb5bf0b0              396 main/binary-arm64/Packages.gz
+SHA512:
+ 2e205b967b8a39c52c32516a74644401be2080742be39e86d5619947904fdf8b116e2ab0dc844ad235f6fc7ad8f451ce249f1c2a8341630513e78203d37c6b0a              537 main/binary-amd64/Packages
+ a04b02a6ac21d36e6067e1f5a021699cd5cb264b199b700ff0d9429e161f7d64624773108d963ca15f4891c4345883236f0c1afc6ddf136dbea81b2bd2d0c323              395 main/binary-amd64/Packages.gz
+ b0839150f4aade0b3ccf136a26eda76ba62285843afb152bb2a175dee8279f367db86e38b3b02d65de11f9fc753afb7ebad4d1323b05dd58809864fbd880eeff              537 main/binary-arm64/Packages
+ 96ad456aa96b55a73116c5f488ef934aca4da0a3a6f8637be6838d085d49327241262933a0d78b1b4e5bee373562d9ebaf830f73d1d05cf1c39c5ca5ab9c3300              396 main/binary-arm64/Packages.gz
