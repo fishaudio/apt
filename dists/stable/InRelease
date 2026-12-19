@@ -4,33 +4,33 @@ Hash: SHA256
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Sat, 19 Dec 2026 04:32:31 +0000
+Date: Sat, 19 Dec 2026 05:24:51 +0000
 Origin: Fish Audio
 Suite: stable
 MD5Sum:
- 2b380254bbbfa02f6212c40165eab6b9              537 main/binary-amd64/Packages
- 206698a2ebe8430a6345497125bdd599              395 main/binary-amd64/Packages.gz
- 3aa8e2543ee8638c8b61e4102008a01d              537 main/binary-arm64/Packages
- 3b6e220e308f9899c3d76c8c147a13be              396 main/binary-arm64/Packages.gz
+ 1f51db362566335fbd2c812c7c42ade0              537 main/binary-amd64/Packages
+ 150f3450c11b509999824955c6727445              395 main/binary-amd64/Packages.gz
+ e0d246b4dd37a5af0e2ec9b006746fee              537 main/binary-arm64/Packages
+ 11e19fd63f0fa64fdd6c6e021eb1a2ad              393 main/binary-arm64/Packages.gz
 SHA1:
- 7e5784faebf4065dd3bfa8516ec6e2b5c3861ec6              537 main/binary-amd64/Packages
- 51726edfb5d069f075abf40478fa671ca62b5cc9              395 main/binary-amd64/Packages.gz
- 6c956630d306c160b8812661ca63c913dbc0c811              537 main/binary-arm64/Packages
- c729a7edd6821a053ad511e65b796b74c75698be              396 main/binary-arm64/Packages.gz
+ 4b6234ba2700be8c844bdf664ee4e03117d98326              537 main/binary-amd64/Packages
+ c53ae01f339e1ca7fee20894fb959fd6a3d70e84              395 main/binary-amd64/Packages.gz
+ a0e9c1a17b8edc7568b3b80895bde5873850ab54              537 main/binary-arm64/Packages
+ 65b4aaa44caa1b6b784596588b3ff699f22e4108              393 main/binary-arm64/Packages.gz
 SHA256:
- 5b0e75e305c54afdd72dc78d9ab0f951b8a50c5a7db9cc9008384364910d82d8              537 main/binary-amd64/Packages
- 13dc14ad71c93855569b993db8cda1871de0e13e8d91e99542c6866ec435c8e2              395 main/binary-amd64/Packages.gz
- c7e357d767e8a33f918b08dad53381787ec86b87abf86fe5bdfb5db8d7b74c3b              537 main/binary-arm64/Packages
- bbb3c5cdb898d2158725ff64687bb5fac4b8209abce6a38070ec39e16805412c              396 main/binary-arm64/Packages.gz
+ d92f5d7b9223f39570a41e41aeaf632bd2183f33988d95048608c85765c6f953              537 main/binary-amd64/Packages
+ 7e84110d142e0b5ba6887ab96c4cb42d7373a31f7cf8f1ee098b2240c0c13e6e              395 main/binary-amd64/Packages.gz
+ 11bd6a6170cfd262c5ba1e6eb8f1455f97382ba6446b30fd675169a173058b21              537 main/binary-arm64/Packages
+ 335e42ed067a5da85d43b16427e294c1bce5c16d6fa25792567d09812188a990              393 main/binary-arm64/Packages.gz
 SHA512:
- 407b44014fc8047b78d5c8dcfc7129ab3d9c4d85cdc1bb68447cbe43042d699a7ebae293f344d43d9ab2151ccddc75f61192cadeab5ebf973639333409711942              537 main/binary-amd64/Packages
- 7b775ef3dc8dc057701ba31fa62549e17341e2a0cbda8fdab96efe26d3aff88e5b7d1ab43f59e19f50e3355cb012d0f9876a5c9a2d0123797947c5e702f8d9c7              395 main/binary-amd64/Packages.gz
- 85e8eac6ed3d32b160ef77bc67be30e81c7d4bb0033b4fb432c65ba400ea12510f6e8dd35e1b8bdcbbc7293b73b0cebac23eac1fbaff1c9914ba937fe067b101              537 main/binary-arm64/Packages
- 4cdc00d943ed4a4baf304c0233ca8f4fb46439a6ff352e2acae7811703d574f3504c097e979bf95f2949721de32e573b4d984035391276e55b34793ff144a58f              396 main/binary-arm64/Packages.gz
+ 571a6e7987e5581448ed51083565e3dda40ea7bb5cb5f2e04aa56563b7736743b70b667a9c9290577bf3f556c785f49904d48566ecd9a778a86a5ee33d66471a              537 main/binary-amd64/Packages
+ 8d2e725e723e17b4922ffcf1c4ee1e442f199164c8859a871788d5c2411c06c9eecb9edc1308b45b234fffedf005d17849cc17d95005deb8f21d55d10c12e749              395 main/binary-amd64/Packages.gz
+ 29016497223e642cb90c374515594d02c63bb498ce39d299126d7681156576782afda631cb24573ff81d42ab55891aa61a6b051f4380c3394dc57ce1d6b8deb9              537 main/binary-arm64/Packages
+ a1937c784c822a94af3a02c9c2f4678c0516c33a21a69745e54095f506a0d4a0fbb75956936a7ad7a9881987e6e3df58b1bb4a3ad445415d61832c78a7f155f4              393 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYIAB0WIQR36qjNVa5V9VvBv25EvNWKZ90bwwUCayYI3wAKCRBEvNWKZ90b
-ww39AP9tq5NEcrmZIhM9ViSulB0qbnDdJf6bJFkcqmlAAxDFAwD/bA5RGE12vBfA
-p1VRbzdUFJ9q3HtcH9jv9kYK6FP4qww=
-=Qgc/
+iHUEARYIAB0WIQR36qjNVa5V9VvBv25EvNWKZ90bwwUCayYVIwAKCRBEvNWKZ90b
+wwLeAQCv4oBwqVUKXV/edfmROAKjfHCL9/8ODdmw+1hPNSbRTwEAg1/Pus1BQIRT
+sHVDaPEfNjzWWGK0B/B2744UdydCdAE=
+=8WjD
 -----END PGP SIGNATURE-----
