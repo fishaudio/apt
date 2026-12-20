@@ -4,33 +4,33 @@ Hash: SHA256
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Sat, 19 Dec 2026 08:21:23 +0000
+Date: Sun, 20 Dec 2026 04:15:33 +0000
 Origin: Fish Audio
 Suite: stable
 MD5Sum:
- 86c4bf4af8bb5147065f114cf5d8c642              537 main/binary-amd64/Packages
- b526523c2af6f0dbf38c882abdd998bd              395 main/binary-amd64/Packages.gz
- d67270d95e1b5f670d0a6887e02176bc              537 main/binary-arm64/Packages
- 549aa70a43e5147c0e17e409901c48f0              395 main/binary-arm64/Packages.gz
+ 4e8df846ad230fb1a26086b8bdf38852              537 main/binary-amd64/Packages
+ 4babf0f636a0fc5dd191610f25b5e613              397 main/binary-amd64/Packages.gz
+ 6d1f4f23b74aa2832dfafafd4184e244              537 main/binary-arm64/Packages
+ d4a605d9997ebf3b85be9ad848b4998e              396 main/binary-arm64/Packages.gz
 SHA1:
- 53573d6d0d7799edbdaca13e7dab11497614272a              537 main/binary-amd64/Packages
- 57915c45cffcdd8aa6eb0f10e7367bcccf58a81b              395 main/binary-amd64/Packages.gz
- 83863839e09ef84cc149fb9d4712bdc618a070af              537 main/binary-arm64/Packages
- ddf07bd74b0b2393bc33d2a9d3c85b246abb39a9              395 main/binary-arm64/Packages.gz
+ 067c90297136d8bb6fe9ffca6f09f3d3fb6391a8              537 main/binary-amd64/Packages
+ 1f82d6ef2f5233c8dcf0b279601aa49bb0721de2              397 main/binary-amd64/Packages.gz
+ cc5d97a72697f5ec30ea6533e9a855050d18ce4b              537 main/binary-arm64/Packages
+ e7a7076a80573bb40119e13ba3a648813f137be8              396 main/binary-arm64/Packages.gz
 SHA256:
- 63ce0e72d2697b202b3155fc15b714f1e23f3e76f9858b5243b5eceefcde1d42              537 main/binary-amd64/Packages
- c2e4e4f71d05290887a6243ed00e2a50cf8752de345544303e27f3886f527f82              395 main/binary-amd64/Packages.gz
- 0c5a44c98fcf307aaf12272a54eed6954b2a426a59c1430057237f87702c80b3              537 main/binary-arm64/Packages
- 31f87b8b7b92e3c9cbea471796ed08e8e43d68ac334cb18c9d80c2a777a18cac              395 main/binary-arm64/Packages.gz
+ 3ca93676d7a592dc21e32f937fe9fbcf4a99bcc7bc96d197875e12cb9165f0f7              537 main/binary-amd64/Packages
+ 7d56b5b6f0c1b844b8d3d36693fed99333cef0d5fdcc88eb7f967f9ced0ad394              397 main/binary-amd64/Packages.gz
+ 2952f0cb95f49daf7620cd4f7664418533e9abbbe0ca6383209b2ed502b1c1c5              537 main/binary-arm64/Packages
+ 746453b8aa43a5f64d265a3638fc9976b99538dcee69d0e92ce8b252c6f33589              396 main/binary-arm64/Packages.gz
 SHA512:
- b19e890fc2a0345c9105cbe48206422de63343c2f50cb4e7e2cbc479fceb8e3375e6bea079805fb25d3652450b8d91a57ff74de7454292d9749bca0b55854a0a              537 main/binary-amd64/Packages
- 41a0765e711f812bf1272d4e594a6b8861dcb365e59a996513fda2e68a7ba61fdc3c5caebbc245481b9ea05caf17bfcd6bd16004fec1c04495d035552c8a2106              395 main/binary-amd64/Packages.gz
- 627166dd3a7077753c57ed16d7d212d64fcb388257a2ae0896ac4a8245ecbe7a2878246fd59aebb22ad6ec87d2eb8582c2aac17a6d85dcd3017fd9da676450c5              537 main/binary-arm64/Packages
- 96c5abf190ec9da5da242ddb4e040e2361f6a92f44d68e52f2c74db4e8a8a6ab068f46ddae36a5ed1f0c50cb2f768a8abd09b83b89bf7cbacfd7c01054285c36              395 main/binary-arm64/Packages.gz
+ abde6cf072bbfccec6f9d98c4177fa09aaf3d1327a5e05f61ff49aa291c6918c194c5d43c85f138f912f5c20dbf7cbdaef181ec29a578e21806e75175ed4534a              537 main/binary-amd64/Packages
+ 3e6402d084ed2be57ff6220b26fa178f702a0454322f521ff7eed529e311a814348043d4ea20b44cdcee1f4f16828d975535aa017b1b804ce1421ede60839978              397 main/binary-amd64/Packages.gz
+ 8db442f1362d7354693beb2fdd4207b6bb6b96b059355e5627b739cdc6e850009be3fd1dbed8ace7dbfb81535415fc793700a8e0f9623744e661a04eb745b1a4              537 main/binary-arm64/Packages
+ ed4a637462054996c0944ad6303fbfd6092cf922c16549145fad242cdd867b19560525a46ebf02ad052ac23befd5cbce87e900982e00576abe3b0e42c7a0970c              396 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYIAB0WIQR36qjNVa5V9VvBv25EvNWKZ90bwwUCayY+gwAKCRBEvNWKZ90b
-w+beAP9HXq3QOyFl7OjsYelc4ycdSHpW3pxVcZEgNpsbLSnRLwEAp+UyzT/SWBqO
-v69/8Fnw9/+Y6m0fe1W7ZzPdVTrtqQg=
-=aYGF
+iHUEARYIAB0WIQR36qjNVa5V9VvBv25EvNWKZ90bwwUCaydWZQAKCRBEvNWKZ90b
+w6JbAQCFWwVp5ycaFWgTQf/xUNOwhOj9i2GbWGM9x1NwusgTZAD+LHEbp/WItxh9
+jvwySN6ryCmaPmNjWtctS97mlC0Oaw4=
+=3lt1
 -----END PGP SIGNATURE-----
