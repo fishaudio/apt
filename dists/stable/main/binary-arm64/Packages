@@ -1,14 +1,14 @@
 Package: fishaudio
-Version: 0.5.4
+Version: 0.5.5
 Architecture: arm64
 Maintainer: Fish Audio <support@fish.audio>
 Depends: libc6 (>= 2.39), libgcc-s1 (>= 4.2), ca-certificates
 Suggests: ffmpeg | mpv, alsa-utils
-Filename: pool/main/f/fishaudio/fishaudio_0.5.4_arm64.deb
-Size: 3306312
-MD5sum: 1fcdca232a7c0d66c9ef81e21973753e
-SHA1: 3e43111b9f5f3294d55ccb363c56e8412ed595bb
-SHA256: b372174d09299bda7410ffd610fc154616cfed9807827e43432f69fe8162e231
+Filename: pool/main/f/fishaudio/fishaudio_0.5.5_arm64.deb
+Size: 3313300
+MD5sum: 8c1afccb6f126c195d1cd0c2564c6774
+SHA1: 92d334aa7b95a03af88471c25e0afd31ce69d628
+SHA256: 8dbf6ff6914c8911e809c5b19cab72964b5e3a6a665a7178c09705e21bb6672e
 Section: sound
 Priority: optional
 Homepage: https://fish.audio/
